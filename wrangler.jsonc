@@ -1,0 +1,11 @@
+{
+  // Proxy du lecteur XJ Player (voir cloudflare-worker.js)
+  "name": "xj-proxy",
+  "main": "cloudflare-worker.js",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "vars": {
+    // Sites autorisés à utiliser ce proxy, séparés par des virgules ("*" = tous)
+    "ALLOWED_ORIGINS": "https://xjapan007.github.io"
+  }
+}
